@@ -584,7 +584,7 @@ test("a favicon ships as a data URI so no network request is needed", () => {
 });
 
 test("social and theme metadata is complete", () => {
-  for (const needle of ['name="author" content="Aariv Patel"', 'name="theme-color"', 'property="og:type" content="website"', 'property="og:url" content="https://aariv.me/museweaver/"', 'name="twitter:card"']) {
+  for (const needle of ['name="author" content="Aariv Patel"', 'name="theme-color"', 'property="og:type" content="website"', 'property="og:url" content="https://aariv.xyz/museweaver/"', 'name="twitter:card"']) {
     assert.ok(indexHtml.includes(needle), needle);
   }
 });
